@@ -1,10 +1,10 @@
-# 📸 Gallery Grid Responsive - Tugas 3
+# 📸 Gallery Grid Responsive
 
 [![Vite](https://img.shields.io/badge/Vite-7.2.2-646CFF?logo=vite)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4.18-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-> **Tugas 3 - Pemrograman Web**  
+> **Tugas Frontend Node.js - Pemrograman Web**  
 > **NIM:** 21060123140160  
 > **Nama:** Banar Pambudi
 
